@@ -1,0 +1,50 @@
+[
+    {
+        "filename": "Leaves.jpg",
+        "disease": "Healthy Pepper Leaf",
+        "confidence": 59.33,
+        "date_time": "05-12-2026 12:50:46 AM"
+    },
+    {
+        "filename": "Leaves.jpg",
+        "disease": "Healthy Pepper Leaf",
+        "confidence": 59.33,
+        "date_time": "05-12-2026 12:53:27 AM"
+    },
+    {
+        "filename": "deseased potato.jpeg",
+        "disease": "Potato Late Blight",
+        "confidence": 56.07,
+        "date_time": "05-12-2026 01:29:23 AM"
+    },
+    {
+        "filename": "WhatsApp Image 2026-12-05 at 1.23.58 AM.jpeg",
+        "disease": "Tomato Early Blight",
+        "confidence": 94.93,
+        "date_time": "05-12-2026 01:30:47 AM"
+    },
+    {
+        "filename": "deseased pepper.jpeg",
+        "disease": "Tomato Early Blight",
+        "confidence": 77.87,
+        "date_time": "05-12-2026 01:32:22 AM"
+    },
+    {
+        "filename": "deseased tomato 2.jpeg",
+        "disease": "Potato Late Blight",
+        "confidence": 40.76,
+        "date_time": "05-12-2026 01:33:27 AM"
+    },
+    {
+        "filename": "deseased tomato 2.jpeg",
+        "disease": "Potato Late Blight",
+        "confidence": 40.76,
+        "date_time": "05-12-2026 01:34:08 AM"
+    },
+    {
+        "filename": "Nazeer ahmad.jpeg",
+        "disease": "Tomato Early Blight",
+        "confidence": 87.84,
+        "date_time": "05-12-2026 01:34:39 AM"
+    }
+]
